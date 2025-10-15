@@ -1,3 +1,17 @@
+
+# Fronted-Mentor-Four-card-feature-section
+
+
+URL del proyecto: [fronted-mentor-four-card-feature-se.vercel.app](fronted-mentor-four-card-feature-se.vercel.app) 
+
+# Tech Stack
+
+[React](https://react.dev/) y [Tailwind](https://tailwindcss.com/)
+
+
+![image](https://github.com/JosueTut/Fronted-Mentor-Four-card-feature-section/blob/main/Captura.png)
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
